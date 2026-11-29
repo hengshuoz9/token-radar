@@ -14,6 +14,8 @@ node main.ts --input snapshot.json --output out
 
 The grader runs the same program with the snapshot mounted at `/input/snapshot.json` and writes `/output`. Open `out/dashboard/index.html` (it reads `out/data.js` next to the `dashboard` folder). Two runs on the same snapshot write the same bytes.
 
+`index.html` at the repository root opens the same board from the committed `data.js`, so the page can be served with no build step. Re-run `main.ts` when the snapshot changes and replace `data.js` with the new `out/data.js`.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
